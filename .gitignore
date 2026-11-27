@@ -1,0 +1,33 @@
+# TI CCS / build outputs
+**/Release/
+**/Debug/
+**/Debug_HIL/
+*.o
+*.obj
+*.d
+*.d_raw
+*.map
+*.out
+*.mcelf
+*.mcelf_xip
+*.appimage*
+*.rprc*
+*.tiimage*
+*.bin
+*.hex
+*.lnkxml
+*.ossr
+
+# IDE / local agent files
+.codex/
+.theia/
+.claude/
+.settings/
+.clangd
+**/.clangd/
+**/__pycache__/
+*.pyc
+*.log
+
+# OS
+.DS_Store
